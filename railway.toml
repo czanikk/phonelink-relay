@@ -1,0 +1,14 @@
+# Railway.app Configuration for PhoneLink Global Relay
+
+[build]
+builder = "NIXPACKS"
+
+[deploy]
+startCommand = "node server.js"
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 10
+
+[healthcheck]
+path = "/health"
+timeout = 30
+interval = 10
